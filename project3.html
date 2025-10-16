@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自作PC構成自動提案ツール - C-roud's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-lines">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <header>
+        <div class="hamburger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Portfolio</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="project-title">自作PC構成自動提案ツール</h1>
+
+        <div class="project-detail-container">
+            <div class="project-image">
+                <img src="project3.png" alt="作品3の画像">
+            </div>
+            <div class="project-description">
+                <section>
+                    <h3>コンセプト</h3>
+                    <p>
+                        趣味で自作デスクトップを構築することをしているのですが、コスパを追求すると構成がある程度固まることに気づきました。
+                        コスパのみを追求すると性能や価格の数値の比較となるため、人間が考えるよりもコンピュータに最適解を求めさせた方が早いのではないか、
+                        と思いこれを作成しました。
+                    </p>
+                </section>
+                <section>
+                    <h3>特徴</h3>
+                    <p>
+                        このツールの特徴はパーツの性能値(PassMark)では評価しきれない内部のチップ性能等も考慮するために、独自に「将来性」という項目を作り、
+                        GPUのRTX5000シリーズやCPUのCore Ultraシリーズなど最新技術が搭載されたパーツには評価値に一定の倍率をかけることで数値には表せない性能面を数値化しています。
+                    </p>
+                </section>
+                <section>
+                    <h3>使用技術</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Excel(ベースとなる評価基準の調整やパーツの元データの整理に使っていました。)</li>
+                    </ul>
+                </section>
+                <section>
+                    <h3>作品URLなど</h3>
+                    <p>
+                        <a href="https://colab.research.google.com/drive/1fLTRuyXoue32dInfBUPHs12nMajnUhLd?usp=sharing" target="_blank">実際に触ってみる</a>
+                    </p>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
